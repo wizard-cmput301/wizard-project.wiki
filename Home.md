@@ -8,7 +8,7 @@ Class Name: Entrant
 | -         | -                   |
 
 
-Class Name: EntrantProfile
+Class Name: Organizer
 | **Responsibilities**              | **Collaborators**                |
 |-----------------------------------|----------------------------------|
 | -             | -                                |
@@ -16,7 +16,7 @@ Class Name: EntrantProfile
 | -         | -                   |
 
 
-Class Name: WaitingList
+Class Name: Admin
 | **Responsibilities**              | **Collaborators**                |
 |-----------------------------------|----------------------------------|
 | -             | -                                |
@@ -54,17 +54,4 @@ Class Name: Camera
 | -         | -                   |
 
 
-Class Name: Organizer
-| **Responsibilities**              | **Collaborators**                |
-|-----------------------------------|----------------------------------|
-| -             | -                                |
-| -               | -                                |
-| -         | -                   |
 
-
-Class Name: Admin
-| **Responsibilities**              | **Collaborators**                |
-|-----------------------------------|----------------------------------|
-| -             | -                                |
-| -               | -                                |
-| -         | -                   |
