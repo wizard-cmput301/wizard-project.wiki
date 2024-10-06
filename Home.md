@@ -12,8 +12,6 @@
 | Be identified by the device to avoid username/password input    | Server, Camera            |
 
 
-
-
 ## Organizer
 | **Responsibilities**              | **Collaborators**                |
 |-----------------------------------|----------------------------------|
@@ -40,32 +38,41 @@
 
 
 
+## Event
+| **Responsibilities**              | **Collaborators**                |
+|-----------------------------------|----------------------------------|
+|          |                             |
+|   |                              |
+|      |                  |
+|     |                  |
+
+
 
 
 ## Server
 | **Responsibilities**              | **Collaborators**                |
 |-----------------------------------|----------------------------------|
-| -             | -                                |
-| -               | -                                |
-| -         | -                   |
+| Stores entrant account details            | Entrant                               |
+| Manages security       | Admin                              |
+| Stores images, QR data     | Camera,  QRCode                 |
+| Stores events      | Events                   |
 
 
 
 ## QRCode
 | **Responsibilities**              | **Collaborators**                |
 |-----------------------------------|----------------------------------|
-| -             | -                                |
-| -               | -                                |
-| -         | -                   |
+| Scannable QR Code        | Camera   |
+| Has content that can be hashed by HashSystem             | Entrant    |
+
 
 
 
 ## Camera
 | **Responsibilities**              | **Collaborators**                |
 |-----------------------------------|----------------------------------|
-| -             | -                                |
-| -               | -                                |
-| -         | -                   |
+| Scans QR Code            | QRCode                              |
+| Upload profile picture or event images  | Entrant, Event                              |
 
 
 
