@@ -1,6 +1,6 @@
 ## Object-Oriented Analysis:
 
-Class Name: Entrant
+## Entrant
 | **Responsibilities**              | **Collaborators**                |
 |-----------------------------------|----------------------------------|
 | Join/Leave waiting list for specific event  | Event            |
@@ -14,7 +14,7 @@ Class Name: Entrant
 
 
 
-Class Name: Organizer
+## Organizer
 | **Responsibilities**              | **Collaborators**                |
 |-----------------------------------|----------------------------------|
 | Create a new event and generate a unique QR code that links to event details     | QRCode, Event    |
@@ -27,7 +27,7 @@ Class Name: Organizer
 
 
 
-Class Name: Admin
+## Admin
 | **Responsibilities**              | **Collaborators**                |
 |-----------------------------------|----------------------------------|
 | Remove events            | Server, Event                               |
@@ -42,7 +42,7 @@ Class Name: Admin
 
 
 
-Class Name: Server
+## Server
 | **Responsibilities**              | **Collaborators**                |
 |-----------------------------------|----------------------------------|
 | -             | -                                |
@@ -51,7 +51,7 @@ Class Name: Server
 
 
 
-Class Name: QRCode
+## QRCode
 | **Responsibilities**              | **Collaborators**                |
 |-----------------------------------|----------------------------------|
 | -             | -                                |
@@ -60,8 +60,7 @@ Class Name: QRCode
 
 
 
-
-Class Name: Camera
+## Camera
 | **Responsibilities**              | **Collaborators**                |
 |-----------------------------------|----------------------------------|
 | -             | -                                |
