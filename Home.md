@@ -1,6 +1,6 @@
 ## Object-Oriented Analysis:
 
-**Class Name: **
+Class Name: 
 | **Responsibilities**              | **Collaborators**                |
 |-----------------------------------|----------------------------------|
 | -             | -                                |
@@ -8,7 +8,7 @@
 | -         | -                   |
 
 
-**Class Name: **
+Class Name: 
 | **Responsibilities**              | **Collaborators**                |
 |-----------------------------------|----------------------------------|
 | -             | -                                |
@@ -16,7 +16,7 @@
 | -         | -                   |
 
 
-**Class Name: **
+Class Name: 
 | **Responsibilities**              | **Collaborators**                |
 |-----------------------------------|----------------------------------|
 | -             | -                                |
