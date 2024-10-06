@@ -30,9 +30,13 @@ Class Name: Organizer
 Class Name: Admin
 | **Responsibilities**              | **Collaborators**                |
 |-----------------------------------|----------------------------------|
-| -             | -                                |
-| -               | -                                |
-| -         | -                   |
+| Remove events            | Server, Event                               |
+| Remove profiles          | Entrant, Server                                |
+| Remove images        | Server, Camera                   |
+| Remove QR data             | Server, QRCode                               |
+| Browse events, profiles, and image        | Entrant, Server, Camera                   |
+| Remove facilities that violate app policy       | Server, Event                 |
+
 
 
 
