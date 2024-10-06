@@ -3,7 +3,7 @@
 Class Name: Entrant
 | **Responsibilities**              | **Collaborators**                |
 |-----------------------------------|----------------------------------|
-| Join/Leave waiting list for specific event  | Event, Waitinglist                          |
+| Join/Leave waiting list for specific event  | Event            |
 | Provide/update personal information such as name, email and optional phone number   | Server                             |
 | Upload/Update profile picture    | Server, Camera            |
 | Receive notifications about registration status and other relevant event updates  | Server, Event            |
