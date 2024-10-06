@@ -17,9 +17,14 @@ Class Name: Entrant
 Class Name: Organizer
 | **Responsibilities**              | **Collaborators**                |
 |-----------------------------------|----------------------------------|
-| -             | -                                |
-| -               | -                                |
-| -         | -                   |
+| Create a new event and generate a unique QR code that links to event details     | QRCode, Event    |
+| Store hash data of the generated QR code in my database              | QRCode, Server                              |
+| View and manage the list of entrants for an event        | Entrants, Event             |
+| Set event capacity limits for waiting lists     |Event    |
+| Upload, update event posters to provide visual information              | Server, Camera, Event      |
+| Send notifications to entrants about registration and waitlist updates        | Server, Event, Entrant       |
+| Manage lists of chosen, canceled, and enrolled entrants | Event, Entrants |
+
 
 
 Class Name: Admin
