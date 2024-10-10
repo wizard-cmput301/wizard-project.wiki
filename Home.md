@@ -36,19 +36,6 @@
 | Remove facilities that violate app policy       | Server, Event                 |
 
 
-
-
-## Event
-| **Responsibilities**              | **Collaborators**                |
-|-----------------------------------|----------------------------------|
-|          |                             |
-|   |                              |
-|      |                  |
-|     |                  |
-
-
-
-
 ## Server
 | **Responsibilities**              | **Collaborators**                |
 |-----------------------------------|----------------------------------|
@@ -73,6 +60,25 @@
 |-----------------------------------|----------------------------------|
 | Scans QR Code            | QRCode                              |
 | Upload profile picture or event images  | Entrant, Event                              |
+
+
+## Event
+| **Responsibilities**              | **Collaborators**                |
+|-----------------------------------|----------------------------------|
+|          |                             |
+|   |                              |
+|      |                  |
+|     |                  |
+
+
+## (Class Name)
+| **Responsibilities**              | **Collaborators**                |
+|-----------------------------------|----------------------------------|
+|          |                             |
+|   |                              |
+|      |                  |
+|     |                  |
+
 
 
 
