@@ -1,15 +1,19 @@
 ## Object-Oriented Analysis:
 
 ## Entrant
-| **Responsibilities**              | **Collaborators**                | Description |
-|-----------------------------------|----------------------------------|----------------------------------|
-| Join/Leave waiting list for specific event  | Event            | -   |
-| Provide/update personal information such as name, email and optional phone number   | Server                             |-    |
-| Upload/Update profile picture    | Server, Camera            |-    |
-| Receive notifications about registration status and other relevant event updates  | Server, Event            |-    |
+| **Responsibilities**              | **Collaborators**                | 
+|-----------------------------------|----------------------------------|
+| Join/Leave waiting list for specific event  | Event            | 
+| Provide/update personal information such as name, email and optional phone number   | Server                             |
+| Upload/Update profile picture    | Server, Camera            |
+| Receive notifications about registration status and other relevant event updates  | Server, Event            |
 | Accept or decline invitations to participate in events    | Event            |-    |
-| View event details or sign up for events by scanning QR codes    | Event, QRCode            |-    |
-| Be identified by the device to avoid username/password input    | Server, Camera            |-    |
+| View event details or sign up for events by scanning QR codes    | Event, QRCode            |
+| Be identified by the device to avoid username/password input    | Server, Camera            |
+
+| **Description**              |       
+|-----------------------------------|
+|-|
 
 
 ## Organizer
@@ -22,6 +26,7 @@
 | Upload, update event posters to provide visual information              | Server, Camera, Event      |
 | Send notifications to entrants about registration and waitlist updates        | Server, Event, Entrant       |
 | Manage lists of chosen, canceled, and enrolled entrants | Event, Entrants |
+
 
 
 
