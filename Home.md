@@ -13,32 +13,38 @@
 
 | **Description**              |       
 |-----------------------------------|
-|-This class represents an entrant in the system. |
+|This class represents an entrant in the system |
 
 
 ## Organizer
 | **Responsibilities**              | **Collaborators**                |
 |-----------------------------------|----------------------------------|
-| Create a new event and generate a unique QR code that links to event details     | QRCode, Event    |
-| Store hash data of the generated QR code in my database              | QRCode, Server                              |
-| View and manage the list of entrants for an event        | Entrants, Event             |
-| Set event capacity limits for waiting lists     |Event    |
-| Upload, update event posters to provide visual information              | Server, Camera, Event      |
-| Send notifications to entrants about registration and waitlist updates        | Server, Event, Entrant       |
-| Manage lists of chosen, canceled, and enrolled entrants | Event, Entrants |
+| Create a new event and generate a unique QR code that links to event details     | Server    |
+| Store hash data of the generated QR code in my database              |      QRCode                       |
+| View and manage the list of entrants for an event        |  Event             |
+| Set event capacity limits for waiting lists     |Camera     |
+| Upload, update event posters to provide visual information              | Entrant       |
+| Send notifications to entrants about registration and waitlist updates        | |
+| Manage lists of chosen, canceled, and enrolled entrants |  |
 
-
+| **Description**              |       
+|-----------------------------------|
+|This class represents an entrant in the system |
 
 
 ## Admin
 | **Responsibilities**              | **Collaborators**                |
 |-----------------------------------|----------------------------------|
-| Remove events            | Server, Event                               |
-| Remove profiles          | Entrant, Server                                |
+| Remove events            |  Event                               |
+| Remove profiles          | Entrant                               |
 | Remove images        | Server, Camera                   |
 | Remove QR data             | Server, QRCode                               |
 | Browse events, profiles, and image        | Entrant, Server, Camera                   |
 | Remove facilities that violate app policy       | Server, Event                 |
+
+| **Description**              |       
+|-----------------------------------|
+|This class represents an entrant in the system |
 
 
 ## Server
@@ -49,6 +55,9 @@
 | Stores images, QR data     | Camera,  QRCode                 |
 | Stores events      | Events                   |
 
+| **Description**              |       
+|-----------------------------------|
+|This class represents an entrant in the system |
 
 
 ## QRCode
@@ -58,7 +67,9 @@
 | Has content that can be hashed by HashSystem             | Entrant    |
 
 
-
+| **Description**              |       
+|-----------------------------------|
+|This class represents an entrant in the system |
 
 ## Camera
 | **Responsibilities**              | **Collaborators**                |
@@ -66,6 +77,9 @@
 | Scans QR Code            | QRCode                              |
 | Upload profile picture or event images  | Entrant, Event                              |
 
+| **Description**              |       
+|-----------------------------------|
+|This class represents an entrant in the system |
 
 ## Event
 | **Responsibilities**              | **Collaborators**                |
@@ -75,14 +89,11 @@
 |      |                  |
 |     |                  |
 
+| **Description**              |       
+|-----------------------------------|
+|This class represents an entrant in the system |
 
-## (Class Name)
-| **Responsibilities**              | **Collaborators**                |
-|-----------------------------------|----------------------------------|
-|          |                             |
-|   |                              |
-|      |                  |
-|     |                  |
+
 
 
 
