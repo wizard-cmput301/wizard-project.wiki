@@ -13,7 +13,7 @@
 
 | **Description**              |       
 |-----------------------------------|
-|This class represents an entrant in the system |
+|The Entrant class represents an entrant; they are able to interact with events held by organizers as well as update their personal information.|
 
 
 ## Organizer
@@ -29,7 +29,7 @@
 
 | **Description**              |       
 |-----------------------------------|
-| |
+| The Organizer class is able to create and manage events for the entrants to see  |
 
 
 ## Admin
@@ -44,7 +44,7 @@
 
 | **Description**              |       
 |-----------------------------------|
-| |
+| The Admin class handles the system-level controls. They are able to remove events, profile and facilities |
 
 
 ## Server
@@ -53,36 +53,35 @@
 | Stores entrant account details            | Entrant                               |
 | Manages security       | Admin                              |
 | Stores images, QR data     |Event                  |
-| Stores events      | |
+| Stores events      | Organizer |
 
 | **Description**              |       
 |-----------------------------------|
-| |
+| The Server class stores all the important information of the entrants as well as the events |
 
 
 ## QRCode
 | **Responsibilities**              | **Collaborators**                |
 |-----------------------------------|----------------------------------|
 | Scannable QR Code        | Server|
-| Has content that can be hashed by HashSystem             | |
+| Has content that can be hashed by HashSystem             | Organizer |
+| Provide event details or allow sign-up when scanned             | Entrant |
 
 
 | **Description**              |       
 |-----------------------------------|
-||
+| The QRCode class handles the generation and management of QR codes |
 
 
 ## Event
 | **Responsibilities**              | **Collaborators**                |
 |-----------------------------------|----------------------------------|
-|          |                             |
-|   |                              |
-|      |                  |
-|     |                  |
+| Store event details        |     System            |
+|  Provide visual information through event posters |  Organizer   |
 
 | **Description**              |       
 |-----------------------------------|
-| |
+| The Event class stores important information about events and displays promotional event posters for the entrants |
 
 
 
