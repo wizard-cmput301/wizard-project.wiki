@@ -1,4 +1,3 @@
-## Object-Oriented Analysis:
 
 ## Entrant
 | **Responsibilities**              | **Collaborators**                | 
