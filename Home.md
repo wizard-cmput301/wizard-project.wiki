@@ -37,7 +37,7 @@
 |-----------------------------------|----------------------------------|
 | Remove events            |  Event                               |
 | Remove profiles          | Entrant                               |
-| Remove images        | Server, Camera                   |
+| Remove images        | Server               |
 | Remove QR data             | QRCode                               |
 | Browse events, profiles, and image        | Camera                   |
 | Remove facilities that violate app policy       |         |
