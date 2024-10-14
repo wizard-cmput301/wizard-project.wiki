@@ -29,7 +29,7 @@
 
 | **Description**              |       
 |-----------------------------------|
-| The Organizer class is able to create and manage events for the entrants to see  |
+| The Organizer class is able to create and manage events. |
 
 
 ## Admin
@@ -44,7 +44,7 @@
 
 | **Description**              |       
 |-----------------------------------|
-| The Admin class handles the system-level controls. They are able to remove events, profile and facilities |
+| The Admin class handles the system-level controls. They are able to remove events, profile and facilities. |
 
 
 ## Server
@@ -57,7 +57,7 @@
 
 | **Description**              |       
 |-----------------------------------|
-| The Server class stores all the important information of the entrants as well as the events |
+| The Server class stores all the important information of the entrants as well as the events. |
 
 
 ## QRCode
@@ -70,7 +70,7 @@
 
 | **Description**              |       
 |-----------------------------------|
-| The QRCode class handles the generation and management of QR codes |
+| The QRCode class handles the generation and management of QR codes. |
 
 
 ## Event
@@ -81,7 +81,7 @@
 
 | **Description**              |       
 |-----------------------------------|
-| The Event class stores important information about events and displays promotional event posters for the entrants |
+| The Event class stores important information about events and displays promotional event posters for the entrants.|
 
 
 
