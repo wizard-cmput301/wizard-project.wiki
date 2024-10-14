@@ -6,7 +6,7 @@
 | Join/Leave waiting list for specific event  | Event            | 
 | Provide/update personal information such as name, email and optional phone number   | Server                             |
 | Upload/Update profile picture    | QRCode         |
-| Receive notifications about registration status and other relevant event updates  | |
+| Receive notifications about registration status and other relevant event updates  | Organizer |
 | Accept or decline invitations to participate in events    |          |
 | View event details or sign up for events by scanning QR codes    |           |
 | Be identified by the device to avoid username/password input    |          |
