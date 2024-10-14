@@ -13,7 +13,7 @@
 
 | **Description**              |       
 |-----------------------------------|
-|-|
+|-This class represents an entrant in the system. |
 
 
 ## Organizer
