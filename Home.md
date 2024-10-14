@@ -6,7 +6,7 @@
 | Join/Leave waiting list for specific event  | Event            | 
 | Provide/update personal information such as name, email and optional phone number   | Server                             |
 | Upload/Update profile picture    | QRCode         |
-| Receive notifications about registration status and other relevant event updates  | Camera         |
+| Receive notifications about registration status and other relevant event updates  | |
 | Accept or decline invitations to participate in events    |          |
 | View event details or sign up for events by scanning QR codes    |           |
 | Be identified by the device to avoid username/password input    |          |
@@ -22,8 +22,8 @@
 | Create a new event and generate a unique QR code that links to event details     | Server    |
 | Store hash data of the generated QR code in my database              |      QRCode                       |
 | View and manage the list of entrants for an event        |  Event             |
-| Set event capacity limits for waiting lists     |Camera     |
-| Upload, update event posters to provide visual information              | Entrant       |
+| Set event capacity limits for waiting lists     |Entrant       |
+| Upload, update event posters to provide visual information              | |
 | Send notifications to entrants about registration and waitlist updates        | |
 | Manage lists of chosen, canceled, and enrolled entrants |  |
 
@@ -39,7 +39,7 @@
 | Remove profiles          | Entrant                               |
 | Remove images        | Server               |
 | Remove QR data             | QRCode                               |
-| Browse events, profiles, and image        | Camera                   |
+| Browse events, profiles, and image        | |
 | Remove facilities that violate app policy       |         |
 
 | **Description**              |       
@@ -52,8 +52,8 @@
 |-----------------------------------|----------------------------------|
 | Stores entrant account details            | Entrant                               |
 | Manages security       | Admin                              |
-| Stores images, QR data     | Camera |
-| Stores events      | Events                   |
+| Stores images, QR data     |Event                  |
+| Stores events      | |
 
 | **Description**              |       
 |-----------------------------------|
@@ -63,23 +63,14 @@
 ## QRCode
 | **Responsibilities**              | **Collaborators**                |
 |-----------------------------------|----------------------------------|
-| Scannable QR Code        | Camera   |
-| Has content that can be hashed by HashSystem             | Entrant    |
+| Scannable QR Code        | Server|
+| Has content that can be hashed by HashSystem             | |
 
 
 | **Description**              |       
 |-----------------------------------|
 ||
 
-## Camera
-| **Responsibilities**              | **Collaborators**                |
-|-----------------------------------|----------------------------------|
-| Scans QR Code            | QRCode                              |
-| Upload profile picture or event images  |  Event                              |
-
-| **Description**              |       
-|-----------------------------------|
-||
 
 ## Event
 | **Responsibilities**              | **Collaborators**                |
