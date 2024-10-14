@@ -29,7 +29,7 @@
 
 | **Description**              |       
 |-----------------------------------|
-|This class represents an entrant in the system |
+| |
 
 
 ## Admin
@@ -38,13 +38,13 @@
 | Remove events            |  Event                               |
 | Remove profiles          | Entrant                               |
 | Remove images        | Server, Camera                   |
-| Remove QR data             | Server, QRCode                               |
-| Browse events, profiles, and image        | Entrant, Server, Camera                   |
-| Remove facilities that violate app policy       | Server, Event                 |
+| Remove QR data             | QRCode                               |
+| Browse events, profiles, and image        | Camera                   |
+| Remove facilities that violate app policy       |         |
 
 | **Description**              |       
 |-----------------------------------|
-|This class represents an entrant in the system |
+| |
 
 
 ## Server
@@ -52,12 +52,12 @@
 |-----------------------------------|----------------------------------|
 | Stores entrant account details            | Entrant                               |
 | Manages security       | Admin                              |
-| Stores images, QR data     | Camera,  QRCode                 |
+| Stores images, QR data     | Camera |
 | Stores events      | Events                   |
 
 | **Description**              |       
 |-----------------------------------|
-|This class represents an entrant in the system |
+| |
 
 
 ## QRCode
@@ -69,17 +69,17 @@
 
 | **Description**              |       
 |-----------------------------------|
-|This class represents an entrant in the system |
+||
 
 ## Camera
 | **Responsibilities**              | **Collaborators**                |
 |-----------------------------------|----------------------------------|
 | Scans QR Code            | QRCode                              |
-| Upload profile picture or event images  | Entrant, Event                              |
+| Upload profile picture or event images  |  Event                              |
 
 | **Description**              |       
 |-----------------------------------|
-|This class represents an entrant in the system |
+||
 
 ## Event
 | **Responsibilities**              | **Collaborators**                |
@@ -91,7 +91,7 @@
 
 | **Description**              |       
 |-----------------------------------|
-|This class represents an entrant in the system |
+| |
 
 
 
