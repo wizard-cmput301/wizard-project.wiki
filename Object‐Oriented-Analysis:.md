@@ -2,10 +2,10 @@
 ## Entrant
 | **Responsibilities**              | **Collaborators**                | 
 |-----------------------------------|----------------------------------|
-| Join/Leave waiting list for specific event  | Event            | 
-| Provide/update personal information such as name, email and optional phone number   | Server                             |
-| Upload/Update profile picture    | QRCode         |
-| Receive notifications about registration status and other relevant event updates  | Organizer |
+| Join/Leave waiting list for specific event  | Event,Server. QRCode,  Organizer   | 
+| Provide/update personal information such as name, email and optional phone number   |                             |
+| Upload/Update profile picture    |         |
+| Receive notifications about registration status and other relevant event updates  | |
 | Accept or decline invitations to participate in events    |          |
 | View event details or sign up for events by scanning QR codes    |           |
 | Be identified by the device to avoid username/password input    |          |
@@ -18,10 +18,10 @@
 ## Organizer
 | **Responsibilities**              | **Collaborators**                |
 |-----------------------------------|----------------------------------|
-| Create a new event and generate a unique QR code that links to event details     | Server    |
-| Store hash data of the generated QR code in my database              |      QRCode                       |
-| View and manage the list of entrants for an event        |  Event             |
-| Set event capacity limits for waiting lists     |Entrant       |
+| Create a new event and generate a unique QR code that links to event details     | Server,QRCode,Event,Entrant  |
+| Store hash data of the generated QR code in my database              |                            |
+| View and manage the list of entrants for an event        |              |
+| Set event capacity limits for waiting lists     |      |
 | Upload, update event posters to provide visual information              | |
 | Send notifications to entrants about registration and waitlist updates        | |
 | Manage lists of chosen, canceled, and enrolled entrants |  |
@@ -34,10 +34,10 @@
 ## Admin
 | **Responsibilities**              | **Collaborators**                |
 |-----------------------------------|----------------------------------|
-| Remove events            |  Event                               |
-| Remove profiles          | Entrant                               |
-| Remove images        | Server               |
-| Remove QR data             | QRCode                               |
+| Remove events            |  Event,Entrant,Server,QRCode                             |
+| Remove profiles          |                               |
+| Remove images        |               |
+| Remove QR data             |                               |
 | Browse events, profiles, and image        | |
 | Remove facilities that violate app policy       |         |
 
@@ -49,10 +49,10 @@
 ## Server
 | **Responsibilities**              | **Collaborators**                |
 |-----------------------------------|----------------------------------|
-| Stores entrant account details            | Entrant                               |
-| Manages security       | Admin                              |
-| Stores images, QR data     |Event                  |
-| Stores events      | Organizer |
+| Stores entrant account details            | Entrant,Admin, Event,  Organizer                            |
+| Manages security       |                              |
+| Stores images, QR data     |                 |
+| Stores events      | |
 
 | **Description**              |       
 |-----------------------------------|
@@ -62,9 +62,9 @@
 ## QRCode
 | **Responsibilities**              | **Collaborators**                |
 |-----------------------------------|----------------------------------|
-| Scannable QR Code        | Server|
-| Has content that can be hashed by HashSystem             | Organizer |
-| Provide event details or allow sign-up when scanned             | Entrant |
+| Scannable QR Code        | Server,Organizer,Entrant|
+| Has content that can be hashed by HashSystem             | |
+| Provide event details or allow sign-up when scanned             | |
 
 
 | **Description**              |       
@@ -75,8 +75,8 @@
 ## Event
 | **Responsibilities**              | **Collaborators**                |
 |-----------------------------------|----------------------------------|
-| Store event details        |     System            |
-|  Provide visual information through event posters |  Organizer   |
+| Store event details        |     System, Organizer        |
+|  Provide visual information through event posters |     |
 
 | **Description**              |       
 |-----------------------------------|
