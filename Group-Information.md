@@ -2,7 +2,7 @@ Student: Jennifer Petrie, jpetrie
 
 Student: Adam Squire, asquire
 
-Student:
+Student: Jancis Delfin, jancisyu
 
 Student:
 
