@@ -1,6 +1,6 @@
 Student: Jennifer Petrie, jpetrie
 
-Student:
+Student: Adam Squire, asquire
 
 Student:
 
