@@ -6,6 +6,6 @@ Student: Jancis Delfin, jancisyu
 
 Student: Slimane Hadjloum, hadjloum
 
-Student:
+Student: Johny Luu, jjluu
 
 Student:
