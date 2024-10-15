@@ -8,4 +8,4 @@ Student: Slimane Hadjloum, hadjloum
 
 Student: Johny Luu, jjluu
 
-Student:
+Student: Nole Kjemhus, kjemhus
