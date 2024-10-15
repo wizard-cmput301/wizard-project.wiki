@@ -4,7 +4,7 @@ Student: Adam Squire, asquire
 
 Student: Jancis Delfin, jancisyu
 
-Student:
+Student: Slimane Hadjloum, hadjloum
 
 Student:
 
