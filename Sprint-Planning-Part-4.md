@@ -1,5 +1,6 @@
 
 **Nov 18 - Nov 25th**
+
 First priority is to add the QR code implementation. Once the QR code is implemented the next big step is to implement the functionality of the lottery, 
 Adam: 
 US 01.03.03 As an entrant I want my profile picture to be deterministically generated from my profile name if  haven't uploaded a profile image yet
