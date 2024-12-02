@@ -97,6 +97,7 @@ US 02.02.02 As an organizer I want to see on a map where entrants joined my even
 
 Jennifer:
 
+US 01.04.03 As an entrant I want to opt out of receiving notifications from organizers and admin
 
 
 Jancis:
