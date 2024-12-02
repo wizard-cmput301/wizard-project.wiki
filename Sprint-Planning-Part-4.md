@@ -36,17 +36,17 @@ US 02.05.01 As an organizer I want to send a notification to chosen entrants to 
 
 Jancis:
 
--US 01.06.02 View event details by scanning qr code
+US 01.06.02 View event details by scanning qr code
 
--US 01.06.01 Able to sign up for waiting list  to event by scanning qr code
+US 01.06.01 Able to sign up for waiting list  to event by scanning qr code
 
--US 02.01.01 Create new event and generating QR code (just the qr code part)
+US 02.01.01 Create new event and generating QR code (just the qr code part)
 
 Fix these after: 
 
--US 01.01.01 Join waiting list for a specific event
+US 01.01.01 Join waiting list for a specific event
 
--US 01.01.02 Unjoin waiting list for a specific event
+US 01.01.02 Unjoin waiting list for a specific event
 
 
 Johny:
