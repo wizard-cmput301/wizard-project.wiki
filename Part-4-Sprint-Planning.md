@@ -8,24 +8,8 @@
 - [x] Adam Squire
 
 ### Discussion
-- item
-
-### Planned work
-
-Johny
-* item
-
-Jancis
-* item
-
-Nole
-* item
-
-Jennifer
-* item
-
-Adam
-* item
+- Research android notifications.
+- Research location permissions.
 
 ***
 
