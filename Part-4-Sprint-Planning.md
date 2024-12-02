@@ -99,8 +99,13 @@ Jancis
 
 
 Nole
-* Admin Testing 
-* US 02.02.02 As an organizer I want to see on a map where entrants joined my event waiting list from.
+* Bug fixing
+* Profile UI Testing
+* Admin UI Testing
+* Organizer UI Testing
+* Project README
+* US 01.08.01 As an entrant, I want to be warned before joining a waiting list that requires geolocation
+* US 02.02.02 As an organizer I want to see on a map where entrants joined my event waiting list from
 
 Jennifer
 * US 01.04.03 As an entrant I want to opt out of receiving notifications from organizers and admin.
