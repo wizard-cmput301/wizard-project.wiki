@@ -32,7 +32,7 @@ Event organizers can create events, allow users to join a waiting list for a set
 
 ### Part 4
 * [Finished Product Backlog](https://github.com/orgs/wizard-cmput301/projects/1)
-* Updated UI Mockups and Storyboard Sequences
+* [Updated UI Mockups and Storyboard Sequences](https://github.com/wizard-cmput301/wizard-project/wiki/Part-4-User-Interface-Mockups)
 * [Updated UML Diagram](https://github.com/wizard-cmput301/wizard-project/wiki/UML-Part-4)
 * Sprint Planning
 * Javadocs
