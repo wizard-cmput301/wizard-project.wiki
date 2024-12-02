@@ -17,22 +17,22 @@ Event organizers can create events, allow users to join a waiting list for a set
 
 ## Project Checkpoints
 ### Part 1
-* team.txt
+* [Team Members](https://github.com/wizard-cmput301/wizard-project/blob/main/doc/team.txt)
 
 ### Part 2
-* Initial Product Backlog
-* UI Mockups and Storyboard Sequences
-* Object-Oriented Analysis (CRC Cards)
+* [Initial Product Backlog](https://github.com/orgs/wizard-cmput301/projects/1)
+* [UI Mockups and Storyboard Sequences](https://github.com/wizard-cmput301/wizard-project/wiki/Part-2-Storyboard-UI)
+* [Object-Oriented Analysis (CRC Cards)](https://github.com/wizard-cmput301/wizard-project/wiki/Part-2-Object%E2%80%90Oriented-Analysis:)
 
 ### Part 3
-* Halfway Product Backlog
-* Updated UI Mockups and Storyboard Sequences
-* UML Diagram
-* Sprint Planning 
+* [Halfway Product Backlog](https://github.com/orgs/wizard-cmput301/projects/1)
+* [Updated UI Mockups and Storyboard Sequences](https://github.com/wizard-cmput301/wizard-project/wiki/Part-3-User-Interface-Mockups-and-Storyboard-Sequences)
+* [UML Diagram](https://github.com/wizard-cmput301/wizard-project/wiki/Part-3-UML)
+* [Sprint Planning](https://github.com/wizard-cmput301/wizard-project/wiki/Part-3-Sprint-Planning)
 
 ### Part 4
-* Finished Product Backlog
-* Updated UI Mockups and Storyboard Sequences
-* Updated UML Diagram
-* Sprint Planning 
+* [Finished Product Backlog](https://github.com/orgs/wizard-cmput301/projects/1)
+* [Updated UI Mockups and Storyboard Sequences]
+* [Updated UML Diagram](https://github.com/wizard-cmput301/wizard-project/wiki/UML-Part-4)
+* Sprint Planning
 * Javadocs
